@@ -1,0 +1,10 @@
+Sheet,Sheet row,Column,Formula,Stored value (cached)
+KEGG_functions,23,Control,=SUM(B3:B22),445
+KEGG_functions,23,Apple,=SUM(C3:C22),465
+KEGG_functions,23,Hempseed,=SUM(D3:D22),455
+COG_functions,23,Control,=SUM(B3:B22),175
+COG_functions,23,Apple,=SUM(C3:C22),185
+COG_functions,23,Hempseed,=SUM(D3:D22),180
+CAZy_functions,13,Control,=SUM(B3:B12),87
+CAZy_functions,13,Apple,=SUM(C3:C12),96
+CAZy_functions,13,Hempseed,=SUM(D3:D12),92

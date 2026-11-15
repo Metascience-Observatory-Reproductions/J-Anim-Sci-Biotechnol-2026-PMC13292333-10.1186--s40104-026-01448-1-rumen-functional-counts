@@ -1,0 +1,51 @@
+Sheet,Sheet row,Feature,Control,Apple,Hempseed
+KEGG_functions,3,Glycolysis / Gluconeogenesis,33,37,16
+KEGG_functions,4,ABC transporters,34,6,19
+KEGG_functions,5,Pyruvate metabolism,10,41,2
+KEGG_functions,6,Starch and sucrose metabolism,30,39,42
+KEGG_functions,7,Amino acid biosynthesis,23,3,19
+KEGG_functions,8,Fatty acid metabolism,19,21,41
+KEGG_functions,9,Oxidative phosphorylation,27,16,38
+KEGG_functions,10,Pentose phosphate pathway,6,38,27
+KEGG_functions,11,TCA cycle,24,18,41
+KEGG_functions,12,Amino sugar and nucleotide sugar metabolism,26,34,27
+KEGG_functions,13,Fructose and mannose metabolism,17,30,14
+KEGG_functions,14,Galactose metabolism,26,33,15
+KEGG_functions,15,Butanoate metabolism,34,16,17
+KEGG_functions,16,Propanoate metabolism,9,28,34
+KEGG_functions,17,Methane metabolism,17,0,2
+KEGG_functions,18,Nitrogen metabolism,34,34,32
+KEGG_functions,19,Sulfur metabolism,35,0,29
+KEGG_functions,20,Phosphotransferase system,4,9,7
+KEGG_functions,21,Bacterial secretion system,17,37,11
+KEGG_functions,22,Flagellar assembly,20,25,22
+COG_functions,3,Carbohydrate transport & metabolism,14,11,10
+COG_functions,4,Energy production & conversion,20,3,4
+COG_functions,5,Amino acid transport & metabolism,15,7,4
+COG_functions,6,"Translation, ribosomal structure",11,13,6
+COG_functions,7,Cell wall/membrane biogenesis,17,15,16
+COG_functions,8,Inorganic ion transport & metabolism,4,11,16
+COG_functions,9,Signal transduction mechanisms,5,5,12
+COG_functions,10,Transcription,17,2,12
+COG_functions,11,"Replication, recombination & repair",14,2,9
+COG_functions,12,Posttranslational modification,5,6,0
+COG_functions,13,Lipid transport & metabolism,1,13,10
+COG_functions,14,Secondary metabolites biosynthesis,3,0,14
+COG_functions,15,Defense mechanisms,4,4,12
+COG_functions,16,Cell motility,10,18,7
+COG_functions,17,Cell cycle control,4,18,9
+COG_functions,18,Nucleotide transport & metabolism,13,14,9
+COG_functions,19,Coenzyme transport & metabolism,0,7,0
+COG_functions,20,General function prediction only,8,10,6
+COG_functions,21,Function unknown,10,15,10
+COG_functions,22,RNA processing & modification,0,11,14
+CAZy_functions,3,GH5: Cellulases,5,13,3
+CAZy_functions,4,GH10: Xylanases,6,8,2
+CAZy_functions,5,GH9: Endoglucanases,8,9,9
+CAZy_functions,6,GH1: Beta-glucosidases,9,13,16
+CAZy_functions,7,GH43: Xylanases/Arabinanases,11,12,15
+CAZy_functions,8,GT2: Glycosyltransferases,6,8,16
+CAZy_functions,9,PL1: Pectate lyases,14,11,3
+CAZy_functions,10,CE1: Carboxylesterases,14,2,19
+CAZy_functions,11,AA1: Laccases,3,11,6
+CAZy_functions,12,CBM2: Cellulose-binding modules,11,9,3
