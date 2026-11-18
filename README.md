@@ -11,6 +11,10 @@
 
 Abdolvahab Ebrahimpour Gorji, Benchu Xue, Tianhai Yan, Tomasz Sadkowski, Xianjiang Chen, Omar Cristobal-Carballo, Steven Morrison, Vahid Razban, Laurence Smith, Sokratis Stergiadis, Katerina Theodoridou, Masoud Shirali. "Apple pomace and hempseed cake can reduce methane intensity (CH₄/DMI) and alter the rumen microbiome in dairy cows: a shotgun metagenomic approach". *Journal of Animal Science and Biotechnology* 17, article 128 (2026). DOI: [10.1186/s40104-026-01448-1](https://doi.org/10.1186/s40104-026-01448-1). Europe PMC: [PMC13292333](https://europepmc.org/article/PMC/PMC13292333).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Additional file 4, "Overall Functional Redundancy" (`40104_2026_1448_MOESM4_ESM.xlsx`), has three sheets: `KEGG_functions` and `COG_functions` (20 rows each) and `CAZy_functions` (10), with one integer per diet and a totals row `=SUM(...)`. The KEGG sheet is headed "The total number of identified functional features across three annotation databases KEGG (Kyoto Encyclopedia of Genes and Genomes) pathways" (COG, CAZy likewise). The values are in `PMC13292333-rumen-functional-counts.csv`, the totals row in `workbook_totals.csv`.
@@ -198,7 +202,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "The animal trial of this research was financially supported by the Biotechnology and Biological Sciences Research Council (BBSRC) [grant number BB/T008776/1] through the Doctoral Training Partnership FoodBioSystems: Biological Processes Across the Agri-Food System from Pre-Farm to Post-Fork. Support for metagenomic data generation, bioinformatics processing, and data analysis was generously provided by the Agri-Food Bioscience Institute (AFBI) via funding from the Northern Ireland Farm Animal Biobank (Project No. 21/5/01), funded by the Department of Agriculture, Environment and Rural Affairs (DAERA)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
